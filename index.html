@@ -1,0 +1,1204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Globe At Home — GFiber Plans &amp; Payment Portal</title>
+
+    <!-- Browser Tab Logo & Social Preview -->
+    <link rel="icon" type="image/jpeg" href="globe-main-logo.jpg">
+    <link rel="apple-touch-icon" href="globe-main-logo.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Globe At Home — GFiber Plans &amp; Payment Portal">
+    <meta property="og:description" content="Official Globe GFiber Prepaid &amp; Postpaid Plans Portal. Pay securely via InstaPay, E-Wallets, or Remittance.">
+    <meta property="og:image" content="globe-main-logo.jpg">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        globe: {
+                            blue: '#0056B3',
+                            bright: '#0072CE',
+                            dark: '#002B5C',
+                            lightBlue: '#EFF6FF',
+                            cyan: '#00A8E8',
+                            magenta: '#E6007E',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-100 text-gray-800 font-sans antialiased min-h-screen w-full overflow-x-hidden flex flex-col">
+
+    <!-- Main Navigation Header (Upper Logo: globe-main-logo.jpg) -->
+    <header class="w-full bg-globe-dark text-white shadow-md sticky top-0 z-30 border-b border-blue-900">
+        <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2">
+            <div class="flex items-center space-x-3 min-w-0">
+                <div class="w-11 h-11 rounded-full bg-white flex items-center justify-center shadow-md overflow-hidden p-0.5 flex-shrink-0 border-2 border-globe-cyan">
+                    <img src="globe-main-logo.jpg" alt="Globe At Home Main Logo"
+                        onerror="if (!this.dataset.pngTried) { this.dataset.pngTried = '1'; this.src = 'globe-main-logo.png'; }"
+                        class="w-full h-full object-cover rounded-full">
+                </div>
+                <div class="min-w-0">
+                    <h1 class="text-lg sm:text-2xl font-black tracking-tight text-white leading-none truncate">
+                        Globe <span class="text-globe-cyan">At Home</span>
+                    </h1>
+                    <p class="text-[11px] sm:text-xs text-blue-200 font-medium mt-0.5 truncate">GFiber Prepaid &amp; Postpaid Payment Portal</p>
+                </div>
+            </div>
+            <div class="flex items-center space-x-2 flex-shrink-0">
+                <span class="inline-flex items-center px-2.5 sm:px-3 py-1 rounded-full text-[10px] sm:text-xs font-extrabold bg-globe-cyan text-slate-950">
+                    ⚡ FAST &amp; UNLI FIBER
+                </span>
+                <div class="hidden md:flex items-center space-x-1.5 text-xs font-medium text-blue-100 bg-white/10 px-3 py-1.5 rounded-full">
+                    <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                    </svg>
+                    <span>Official Payment Portal</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="flex-grow w-full max-w-7xl mx-auto px-0 sm:px-6 lg:px-8 py-0 sm:py-8 pb-24">
+
+        <!-- Intro Banner Card -->
+        <div class="w-full bg-gradient-to-r from-globe-dark via-globe-blue to-sky-700 rounded-none sm:rounded-2xl px-4 py-6 sm:p-8 text-white shadow-lg mb-0 sm:mb-8 relative overflow-hidden border-b sm:border border-blue-400/30">
+            <div class="relative z-10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <div class="flex flex-wrap items-center gap-2 mb-2.5">
+                        <span class="inline-block bg-white text-globe-dark font-extrabold text-[11px] sm:text-xs uppercase tracking-widest px-3 py-1 rounded-full">More Connection, More Possibilities</span>
+                        <span class="inline-block bg-globe-magenta text-white font-extrabold text-[11px] sm:text-xs uppercase tracking-wider px-3 py-1 rounded-full">GFiber Promo</span>
+                    </div>
+                    <h2 class="text-xl sm:text-3xl font-extrabold mb-2 leading-tight">Globe GFiber Plans &amp; Bill Payment Portal</h2>
+                    <p class="text-blue-100 text-xs sm:text-base max-w-3xl leading-relaxed">
+                        Select your preferred <strong>GFiber Prepaid</strong> or <strong>GFiber Postpaid</strong> plan below to auto-fill your payment amount, enter your subscriber details, and pay securely via <strong>InstaPay</strong>, <strong>E-Wallets</strong>, or <strong>Remittance</strong>.
+                    </p>
+                </div>
+                <div class="hidden lg:flex w-20 h-20 rounded-full bg-white p-1 shadow-xl flex-shrink-0 border-2 border-globe-cyan">
+                    <img src="globe-main-logo.jpg" alt="Globe Emblem"
+                        onerror="if (!this.dataset.pngTried) { this.dataset.pngTried = '1'; this.src = 'globe-main-logo.png'; }"
+                        class="w-full h-full object-cover rounded-full">
+                </div>
+            </div>
+            <div class="absolute -right-10 -bottom-12 w-52 h-52 rounded-full bg-globe-cyan opacity-20 pointer-events-none"></div>
+        </div>
+
+        <!-- Inline Error Alert Box -->
+        <div id="errorAlert" class="hidden my-3 sm:mb-6 bg-red-50 border-l-4 border-red-600 p-4 rounded-none sm:rounded-xl shadow-sm flex items-start space-x-3">
+            <svg class="w-5 h-5 text-red-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <div class="flex-1">
+                <h3 class="text-sm font-bold text-red-800">Please check your details</h3>
+                <p id="errorAlertMessage" class="text-xs sm:text-sm text-red-700 mt-1">All required fields must be filled out properly.</p>
+            </div>
+            <button type="button" onclick="hideError()" class="text-red-400 hover:text-red-600">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
+
+        <form id="paymentForm" novalidate class="w-full space-y-3 sm:space-y-8">
+
+            <!-- Section 1: Pick Your Globe GFiber Plan / Promo -->
+            <section class="w-full bg-white rounded-none sm:rounded-2xl shadow-sm border-y sm:border border-gray-200 px-4 py-6 sm:p-8">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between border-b border-gray-100 pb-4 mb-6 gap-2">
+                    <div class="flex items-center space-x-3">
+                        <span class="w-7 h-7 rounded-full bg-globe-lightBlue text-globe-blue font-extrabold text-sm flex items-center justify-center flex-shrink-0">1</span>
+                        <h3 class="text-base sm:text-lg font-extrabold text-globe-dark">Select Your Globe GFiber Plan or Promo</h3>
+                    </div>
+                    <span class="text-xs font-bold text-globe-blue bg-globe-lightBlue border border-blue-200 px-3 py-1 rounded-full self-start sm:self-auto">
+                        ✓ Tap any plan to auto-fill price
+                    </span>
+                </div>
+
+                <!-- Category A: GLOBE PREPAID / GFIBER PREPAID -->
+                <div class="mb-8">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                        <div class="flex items-center gap-2">
+                            <span class="px-2.5 py-1 rounded-lg bg-globe-blue text-white text-xs font-black uppercase tracking-wider">Globe Prepaid</span>
+                            <span class="text-xs font-bold text-gray-600">No Lock-Up Contract • Reloadable Unli Fiber</span>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5" role="radiogroup" aria-label="Globe Prepaid Plans">
+                        <!-- Prepaid 1: ₱699 Installation Fee + Free 7 Days -->
+                        <label class="plan-card w-full cursor-pointer p-4 rounded-xl border-2 border-gray-200 hover:border-globe-blue/70 transition-all bg-white flex flex-col justify-between select-none">
+                            <div>
+                                <div class="flex items-start justify-between gap-2">
+                                    <div>
+                                        <span class="inline-block text-[10px] font-black uppercase px-2 py-0.5 rounded bg-pink-100 text-globe-magenta mb-1">NEW INSTALL PROMO</span>
+                                        <h4 class="text-sm font-extrabold text-gray-900">GFiber Prepaid Installation</h4>
+                                    </div>
+                                    <input type="radio" name="selectedPlan" value="GFiber Prepaid Installation + Free 7 Days Unli — ₱699" data-amount="699" class="accent-globe-blue w-4 h-4 mt-1 flex-shrink-0">
+                                </div>
+                                <ul class="mt-2 space-y-1 text-xs text-gray-600">
+                                    <li>• Includes <strong>Modem, Installation &amp; Activation</strong></li>
+                                    <li>• <strong>FREE 7 Days Unli Internet</strong> included</li>
+                                    <li>• No monthly contract • Easy to reload</li>
+                                </ul>
+                            </div>
+                            <div class="pt-3 mt-3 border-t border-gray-100 flex items-center justify-between">
+                                <span class="text-xs text-gray-500 font-semibold">One-Time Fee:</span>
+                                <span class="text-xl font-black text-globe-blue">₱699</span>
+                            </div>
+                        </label>
+
+                        <!-- Prepaid 2: ₱699 — 7 Days 300 Mbps -->
+                        <label class="plan-card w-full cursor-pointer p-4 rounded-xl border-2 border-gray-200 hover:border-globe-blue/70 transition-all bg-white flex flex-col justify-between select-none">
+                            <div>
+                                <div class="flex items-start justify-between gap-2">
+                                    <div>
+                                        <span class="inline-block text-[10px] font-black uppercase px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 mb-1">7 DAYS UNLI</span>
+                                        <h4 class="text-sm font-extrabold text-gray-900">Globe Prepaid — 300 Mbps (7 Days)</h4>
+                                    </div>
+                                    <input type="radio" name="selectedPlan" value="Globe Prepaid 300 Mbps (7 Days Unli) — ₱699" data-amount="699" class="accent-globe-blue w-4 h-4 mt-1 flex-shrink-0">
+                                </div>
+                                <ul class="mt-2 space-y-1 text-xs text-gray-600">
+                                    <li>• Speed: <strong>Up to 300 Mbps</strong></li>
+                                    <li>• Validity: <strong>7 Days Unli Internet</strong></li>
+                                    <li>• No lock-up contract</li>
+                                </ul>
+                            </div>
+                            <div class="pt-3 mt-3 border-t border-gray-100 flex items-center justify-between">
+                                <span class="text-xs text-gray-500 font-semibold">Promo Load:</span>
+                                <span class="text-xl font-black text-globe-blue">₱699</span>
+                            </div>
+                        </label>
+
+                        <!-- Prepaid 3: ₱749 — 50 Mbps (30 Days) -->
+                        <label class="plan-card w-full cursor-pointer p-4 rounded-xl border-2 border-gray-200 hover:border-globe-blue/70 transition-all bg-white flex flex-col justify-between select-none">
+                            <div>
+                                <div class="flex items-start justify-between gap-2">
+                                    <div>
+                                        <span class="inline-block text-[10px] font-black uppercase px-2 py-0.5 rounded bg-sky-100 text-sky-800 mb-1">POPULAR</span>
+                                        <h4 class="text-sm font-extrabold text-gray-900">Globe Prepaid — 50 Mbps (30 Days)</h4>
+                                    </div>
+                                    <input type="radio" name="selectedPlan" value="Globe Prepaid 50 Mbps (30 Days Unli) — ₱749" data-amount="749" class="accent-globe-blue w-4 h-4 mt-1 flex-shrink-0">
+                                </div>
+                                <ul class="mt-2 space-y-1 text-xs text-gray-600">
+                                    <li>• Speed: <strong>Up to 50 Mbps</strong></li>
+                                    <li>• Validity: <strong>30 Days Unli Fiber Internet</strong></li>
+                                    <li>• Ideal for WFH, Online Class &amp; Streaming</li>
+                                </ul>
+                            </div>
+                            <div class="pt-3 mt-3 border-t border-gray-100 flex items-center justify-between">
+                                <span class="text-xs text-gray-500 font-semibold">30-Day Load:</span>
+                                <span class="text-xl font-black text-globe-blue">₱749</span>
+                            </div>
+                        </label>
+
+                        <!-- Prepaid 4: ₱999 — 100 Mbps (30 Days) -->
+                        <label class="plan-card w-full cursor-pointer p-4 rounded-xl border-2 border-gray-200 hover:border-globe-blue/70 transition-all bg-white flex flex-col justify-between select-none">
+                            <div>
+                                <div class="flex items-start justify-between gap-2">
+                                    <div>
+                                        <span class="inline-block text-[10px] font-black uppercase px-2 py-0.5 rounded bg-pink-100 text-globe-magenta mb-1">GREAT VALUE</span>
+                                        <h4 class="text-sm font-extrabold text-gray-900">Globe Prepaid — 100 Mbps (30 Days)</h4>
+                                    </div>
+                                    <input type="radio" name="selectedPlan" value="Globe Prepaid 100 Mbps (30 Days Unli) — ₱999" data-amount="999" class="accent-globe-blue w-4 h-4 mt-1 flex-shrink-0">
+                                </div>
+                                <ul class="mt-2 space-y-1 text-xs text-gray-600">
+                                    <li>• Speed: <strong>Up to 100 Mbps</strong></li>
+                                    <li>• Validity: <strong>30 Days Unli Internet</strong></li>
+                                    <li>• Multi-device streaming &amp; gaming</li>
+                                </ul>
+                            </div>
+                            <div class="pt-3 mt-3 border-t border-gray-100 flex items-center justify-between">
+                                <span class="text-xs text-gray-500 font-semibold">30-Day Load:</span>
+                                <span class="text-xl font-black text-globe-blue">₱999</span>
+                            </div>
+                        </label>
+
+                        <!-- Prepaid 5: ₱1,499 — 300 Mbps (30 Days) -->
+                        <label class="plan-card w-full cursor-pointer p-4 rounded-xl border-2 border-gray-200 hover:border-globe-blue/70 transition-all bg-white flex flex-col justify-between select-none">
+                            <div>
+                                <div class="flex items-start justify-between gap-2">
+                                    <div>
+                                        <span class="inline-block text-[10px] font-black uppercase px-2 py-0.5 rounded bg-purple-100 text-purple-800 mb-1">👑 FASTEST PREPAID</span>
+                                        <h4 class="text-sm font-extrabold text-gray-900">Globe Prepaid — 300 Mbps (30 Days)</h4>
+                                    </div>
+                                    <input type="radio" name="selectedPlan" value="Globe Prepaid 300 Mbps (30 Days Unli) — ₱1,499" data-amount="1499" class="accent-globe-blue w-4 h-4 mt-1 flex-shrink-0">
+                                </div>
+                                <ul class="mt-2 space-y-1 text-xs text-gray-600">
+                                    <li>• Speed: <strong>Up to 300 Mbps</strong></li>
+                                    <li>• Validity: <strong>30 Days Unli Internet</strong></li>
+                                    <li>• Maximum prepaid fiber speed, no lock-up</li>
+                                </ul>
+                            </div>
+                            <div class="pt-3 mt-3 border-t border-gray-100 flex items-center justify-between">
+                                <span class="text-xs text-gray-500 font-semibold">30-Day Load:</span>
+                                <span class="text-xl font-black text-globe-blue">₱1,499</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Category B: GLOBE GFIBER POSTPAID PLANS -->
+                <div class="pt-6 border-t border-gray-200">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                        <div class="flex items-center gap-2">
+                            <span class="px-2.5 py-1 rounded-lg bg-globe-dark text-white text-xs font-black uppercase tracking-wider">GFiber Postpaid</span>
+                            <span class="text-xs font-bold text-gray-600">Next-Gen WiFi-6 Modem • Disney+ &amp; Blast TV Included</span>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4" role="radiogroup" aria-label="Globe Postpaid Plans">
+                        <!-- Postpaid 1: GFiber Plan 1499 -->
+                        <label class="plan-card w-full cursor-pointer p-4 rounded-xl border-2 border-gray-200 hover:border-globe-blue/70 transition-all bg-white flex flex-col justify-between select-none">
+                            <div>
+                                <div class="flex items-start justify-between gap-2">
+                                    <div>
+                                        <span class="inline-block text-[10px] font-black uppercase px-2 py-0.5 rounded bg-blue-100 text-globe-blue mb-1">GFIBER PLAN 1499</span>
+                                        <h4 class="text-base font-extrabold text-gray-900">Up to 300 Mbps</h4>
+                                    </div>
+                                    <input type="radio" name="selectedPlan" value="GFiber Postpaid Plan 1499 (Up to 300 Mbps) — ₱1,499" data-amount="1499" class="accent-globe-blue w-5 h-5 mt-1 flex-shrink-0">
+                                </div>
+                                <ul class="mt-2.5 space-y-1 text-xs text-gray-600">
+                                    <li>• Speed: <strong>Up to 300 Mbps</strong> Unli Fiber</li>
+                                    <li>• Includes <strong>Disney+ &amp; Blast TV</strong> access</li>
+                                    <li>• Next-Gen <strong>WiFi-6 Modem</strong> • Nationwide</li>
+                                </ul>
+                            </div>
+                            <div class="pt-3 mt-3 border-t border-gray-100 flex items-center justify-between">
+                                <span class="text-xs text-gray-500 font-semibold">Monthly / Cash-Out:</span>
+                                <span class="text-xl font-black text-globe-dark">₱1,499</span>
+                            </div>
+                        </label>
+
+                        <!-- Postpaid 2: GFiber Plan 1999 -->
+                        <label class="plan-card w-full cursor-pointer p-4 rounded-xl border-2 border-gray-200 hover:border-globe-blue/70 transition-all bg-white flex flex-col justify-between select-none">
+                            <div>
+                                <div class="flex items-start justify-between gap-2">
+                                    <div>
+                                        <span class="inline-block text-[10px] font-black uppercase px-2 py-0.5 rounded bg-teal-100 text-teal-800 mb-1">GFIBER PLAN 1999</span>
+                                        <h4 class="text-base font-extrabold text-gray-900">Up to 500 Mbps</h4>
+                                    </div>
+                                    <input type="radio" name="selectedPlan" value="GFiber Postpaid Plan 1999 (Up to 500 Mbps) — ₱1,999" data-amount="1999" class="accent-globe-blue w-5 h-5 mt-1 flex-shrink-0">
+                                </div>
+                                <ul class="mt-2.5 space-y-1 text-xs text-gray-600">
+                                    <li>• Speed: <strong>Up to 500 Mbps</strong> Unli Fiber</li>
+                                    <li>• Includes <strong>Disney+ &amp; Blast TV</strong> access</li>
+                                    <li>• Next-Gen <strong>WiFi-6 Modem</strong> • Nationwide</li>
+                                </ul>
+                            </div>
+                            <div class="pt-3 mt-3 border-t border-gray-100 flex items-center justify-between">
+                                <span class="text-xs text-gray-500 font-semibold">Monthly / Cash-Out:</span>
+                                <span class="text-xl font-black text-globe-dark">₱1,999</span>
+                            </div>
+                        </label>
+
+                        <!-- Postpaid 3: GFiber Plan 2499 -->
+                        <label class="plan-card w-full cursor-pointer p-4 rounded-xl border-2 border-gray-200 hover:border-globe-blue/70 transition-all bg-white flex flex-col justify-between select-none">
+                            <div>
+                                <div class="flex items-start justify-between gap-2">
+                                    <div>
+                                        <span class="inline-block text-[10px] font-black uppercase px-2 py-0.5 rounded bg-purple-100 text-purple-800 mb-1">GFIBER PLAN 2499</span>
+                                        <h4 class="text-base font-extrabold text-gray-900">Up to 1 Gbps (1,000 Mbps)</h4>
+                                    </div>
+                                    <input type="radio" name="selectedPlan" value="GFiber Postpaid Plan 2499 (Up to 1 Gbps) — ₱2,499" data-amount="2499" class="accent-globe-blue w-5 h-5 mt-1 flex-shrink-0">
+                                </div>
+                                <ul class="mt-2.5 space-y-1 text-xs text-gray-600">
+                                    <li>• Speed: <strong>Up to 1 Gbps (1,000 Mbps)</strong></li>
+                                    <li>• Includes <strong>Disney+ &amp; Blast TV</strong> access</li>
+                                    <li>• Next-Gen <strong>WiFi-6 Modem</strong> • Nationwide</li>
+                                </ul>
+                            </div>
+                            <div class="pt-3 mt-3 border-t border-gray-100 flex items-center justify-between">
+                                <span class="text-xs text-gray-500 font-semibold">Monthly / Cash-Out:</span>
+                                <span class="text-xl font-black text-globe-dark">₱2,499</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 2: Subscriber & Billing Information -->
+            <section class="w-full bg-white rounded-none sm:rounded-2xl shadow-sm border-y sm:border border-gray-200 px-4 py-6 sm:p-8">
+                <div class="flex items-center space-x-3 border-b border-gray-100 pb-4 mb-6">
+                    <span class="w-7 h-7 rounded-full bg-globe-lightBlue text-globe-blue font-extrabold text-sm flex items-center justify-center flex-shrink-0">2</span>
+                    <h3 class="text-base sm:text-lg font-extrabold text-globe-dark">Subscriber &amp; Installation Details</h3>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
+                    <!-- Subscriber Name -->
+                    <div class="md:col-span-2">
+                        <label for="customerName" class="block text-sm font-semibold text-gray-700 mb-1.5">
+                            Subscriber Full Name <span class="text-red-500">*</span>
+                        </label>
+                        <input type="text" id="customerName" name="customerName" required
+                            placeholder="e.g., Juan Dela Cruz"
+                            class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-globe-blue focus:border-globe-blue outline-none transition text-gray-800 placeholder-gray-400">
+                    </div>
+
+                    <!-- Installation / Service Address -->
+                    <div class="md:col-span-2">
+                        <label for="address" class="block text-sm font-semibold text-gray-700 mb-1.5">
+                            Installation / Service Address <span class="text-red-500">*</span>
+                        </label>
+                        <input type="text" id="address" name="address" required
+                            placeholder="e.g., Unit 4B, Mabolo, Cebu City, Cebu"
+                            class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-globe-blue focus:border-globe-blue outline-none transition text-gray-800 placeholder-gray-400">
+                    </div>
+
+                    <!-- Account / Application Number (Optional) -->
+                    <div>
+                        <label for="accountNumber" class="block text-sm font-semibold text-gray-700 mb-1.5">
+                            Globe Account / Application No. <span class="text-xs font-normal text-gray-400">(Optional)</span>
+                        </label>
+                        <input type="text" id="accountNumber" name="accountNumber" maxlength="16"
+                            placeholder="e.g., 987654321"
+                            class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-globe-blue focus:border-globe-blue outline-none transition text-gray-800 placeholder-gray-400 font-mono">
+                        <p class="text-xs text-gray-400 mt-1">Leave blank if applying as a new GFiber subscriber</p>
+                    </div>
+
+                    <!-- Phone Number -->
+                    <div>
+                        <label for="phoneNumber" class="block text-sm font-semibold text-gray-700 mb-1.5">
+                            Mobile / Contact Number <span class="text-red-500">*</span>
+                        </label>
+                        <input type="tel" id="phoneNumber" name="phoneNumber" required
+                            placeholder="e.g., 0917 123 4567"
+                            class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-globe-blue focus:border-globe-blue outline-none transition text-gray-800 placeholder-gray-400">
+                        <p class="text-xs text-gray-400 mt-1">Technician &amp; SMS activation updates will be sent here</p>
+                    </div>
+
+                    <!-- Amount To Pay -->
+                    <div class="md:col-span-2">
+                        <label for="amountToPay" class="block text-sm font-semibold text-gray-700 mb-1.5">
+                            Amount To Pay <span class="text-red-500">*</span>
+                        </label>
+                        <div class="relative w-full">
+                            <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+                                <span class="text-gray-500 font-bold text-lg">₱</span>
+                            </div>
+                            <input type="number" id="amountToPay" name="amountToPay" required step="0.01" min="1"
+                                placeholder="0.00"
+                                class="w-full pl-10 pr-20 py-3.5 rounded-xl border border-gray-300 focus:ring-2 focus:ring-globe-blue focus:border-globe-blue outline-none transition text-gray-900 font-extrabold text-lg placeholder-gray-400">
+                            <div class="absolute inset-y-0 right-0 pr-4 flex items-center pointer-events-none">
+                                <span class="text-xs font-semibold text-gray-400 bg-gray-100 px-2 py-1 rounded">PHP</span>
+                            </div>
+                        </div>
+                        <p class="text-xs text-gray-500 mt-1">Auto-filled when you pick a GFiber plan above (or type a custom bill amount).</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 3: Option to Pay (InstaPay, E-Wallets, Remittance) -->
+            <section class="w-full bg-white rounded-none sm:rounded-2xl shadow-sm border-y sm:border border-gray-200 px-4 py-6 sm:p-8">
+                <div class="flex items-center space-x-3 border-b border-gray-100 pb-4 mb-6">
+                    <span class="w-7 h-7 rounded-full bg-globe-lightBlue text-globe-blue font-extrabold text-sm flex items-center justify-center flex-shrink-0">3</span>
+                    <h3 class="text-base sm:text-lg font-extrabold text-globe-dark">Option to Pay</h3>
+                </div>
+
+                <!-- 3 Payment Option Cards -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4" role="radiogroup" aria-label="Option to pay">
+
+                    <!-- 1. Instapay -->
+                    <label class="payment-option-card w-full cursor-pointer relative flex items-center p-4 rounded-xl border-2 border-gray-200 hover:border-globe-blue/60 transition-all bg-white select-none">
+                        <input type="radio" name="paymentOption" value="Instapay" class="sr-only">
+                        <div class="w-11 h-11 rounded-lg bg-blue-50 text-globe-blue flex items-center justify-center mr-3.5 flex-shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z" />
+                            </svg>
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <span class="block font-bold text-gray-800 text-sm sm:text-base">1. InstaPay</span>
+                            <span class="block text-xs text-gray-500 truncate">BDO, BPI, UnionBank, QR Ph</span>
+                        </div>
+                        <div class="check-indicator w-5 h-5 rounded-full border-2 border-gray-300 flex items-center justify-center flex-shrink-0 ml-2">
+                            <div class="w-2.5 h-2.5 rounded-full bg-globe-blue hidden"></div>
+                        </div>
+                    </label>
+
+                    <!-- 2. E-Wallets -->
+                    <label class="payment-option-card w-full cursor-pointer relative flex items-center p-4 rounded-xl border-2 border-gray-200 hover:border-globe-blue/60 transition-all bg-white select-none">
+                        <input type="radio" name="paymentOption" value="E-Wallets" class="sr-only">
+                        <div class="w-11 h-11 rounded-lg bg-sky-50 text-sky-600 flex items-center justify-center mr-3.5 flex-shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <span class="block font-bold text-gray-800 text-sm sm:text-base">2. E-Wallets</span>
+                            <span class="block text-xs text-gray-500 truncate">GCash, Maya, PalawanPay QR</span>
+                        </div>
+                        <div class="check-indicator w-5 h-5 rounded-full border-2 border-gray-300 flex items-center justify-center flex-shrink-0 ml-2">
+                            <div class="w-2.5 h-2.5 rounded-full bg-globe-blue hidden"></div>
+                        </div>
+                    </label>
+
+                    <!-- 3. Remittance -->
+                    <label class="payment-option-card w-full cursor-pointer relative flex items-center p-4 rounded-xl border-2 border-gray-200 hover:border-globe-blue/60 transition-all bg-white select-none">
+                        <input type="radio" name="paymentOption" value="Remittance" class="sr-only">
+                        <div class="w-11 h-11 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center mr-3.5 flex-shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                            </svg>
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <span class="block font-bold text-gray-800 text-sm sm:text-base">3. Remittance</span>
+                            <span class="block text-xs text-gray-500 truncate">Palawan, Cebuana, M Lhuillier</span>
+                        </div>
+                        <div class="check-indicator w-5 h-5 rounded-full border-2 border-gray-300 flex items-center justify-center flex-shrink-0 ml-2">
+                            <div class="w-2.5 h-2.5 rounded-full bg-globe-blue hidden"></div>
+                        </div>
+                    </label>
+
+                </div>
+
+                <!-- Dynamic Conditional Views Container -->
+                <div class="mt-6 pt-6 border-t border-gray-100">
+
+                    <!-- SHARED QR VIEW FOR INSTAPAY & E-WALLETS (instapay-ewallet-qr.jpg) -->
+                    <div id="panel-QrPayment" class="payment-detail-panel hidden w-full bg-slate-50 rounded-xl p-4 sm:p-6 border border-globe-blue/30 shadow-inner transition-all duration-300">
+                        <div class="flex flex-col md:flex-row items-center md:items-start gap-6">
+
+                            <!-- Left Column: QR Code + 5-Minute Countdown Directly Under QR -->
+                            <div class="w-full md:max-w-[290px] flex-shrink-0 space-y-4">
+                                <div class="w-full bg-white p-4 rounded-2xl border border-gray-200 shadow-sm flex flex-col items-center">
+                                    <img id="instapayQrImg" src="instapay-ewallet-qr.jpg" alt="InstaPay & E-Wallet QR Code"
+                                        onerror="if (!this.dataset.pngTried) { this.dataset.pngTried = '1'; this.src = 'instapay-ewallet-qr.png'; } else { this.classList.add('hidden'); document.getElementById('instapayQrFallback').classList.remove('hidden'); }"
+                                        class="w-full max-w-[240px] h-auto rounded-lg object-contain">
+
+                                    <div id="instapayQrFallback" class="hidden w-full flex flex-col items-center text-center py-2">
+                                        <div class="flex flex-wrap items-center justify-center gap-1 mb-1.5 select-none">
+                                            <span class="text-[11px] font-black px-2 py-0.5 rounded bg-blue-50 text-[#004A99]">InstaPay</span>
+                                            <span class="text-[11px] font-black px-2 py-0.5 rounded bg-sky-50 text-blue-600">GCash</span>
+                                            <span class="text-[11px] font-black px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Maya</span>
+                                            <span class="text-[11px] font-black px-2 py-0.5 rounded bg-indigo-50 text-[#0B4F9C]">PalawanPay</span>
+                                        </div>
+                                        <p class="text-sm font-extrabold text-gray-800 tracking-wide">GLOBE GFIBER PORTAL</p>
+                                        <p class="text-xs font-bold text-gray-600 mb-3">InstaPay • GCash • Maya • PalawanPay</p>
+
+                                        <div class="relative w-44 h-44 bg-white p-1.5 border border-gray-100 rounded-lg">
+                                            <svg class="w-full h-full text-black" viewBox="0 0 120 120" fill="currentColor">
+                                                <path d="M8,8 h30 v30 h-30 z M14,14 v18 h18 v-18 z M19,19 h8 v8 h-8 z"/>
+                                                <path d="M82,8 h30 v30 h-30 z M88,14 v18 h18 v-18 z M93,19 h8 v8 h-8 z"/>
+                                                <path d="M8,82 h30 v30 h-30 z M14,88 v18 h18 v-18 z M19,93 h8 v8 h-8 z"/>
+                                                <rect x="44" y="8" width="6" height="6"/><rect x="56" y="8" width="12" height="6"/><rect x="72" y="14" width="6" height="12"/>
+                                                <rect x="44" y="20" width="12" height="6"/><rect x="62" y="26" width="6" height="12"/><rect x="44" y="32" width="6" height="6"/>
+                                                <rect x="8" y="44" width="12" height="6"/><rect x="26" y="44" width="12" height="6"/><rect x="8" y="56" width="6" height="12"/>
+                                                <rect x="20" y="62" width="18" height="6"/><rect x="8" y="72" width="12" height="6"/>
+                                                <rect x="82" y="44" width="12" height="6"/><rect x="100" y="44" width="12" height="6"/><rect x="88" y="56" width="18" height="6"/>
+                                                <rect x="82" y="68" width="12" height="6"/><rect x="100" y="68" width="12" height="12"/>
+                                                <rect x="44" y="82" width="12" height="6"/><rect x="62" y="82" width="12" height="6"/><rect x="44" y="94" width="6" height="18"/>
+                                                <rect x="56" y="100" width="18" height="6"/><rect x="68" y="106" width="12" height="6"/>
+                                                <rect x="82" y="88" width="12" height="12"/><rect x="100" y="88" width="12" height="6"/><rect x="94" y="100" width="18" height="12"/>
+                                            </svg>
+                                        </div>
+                                    </div>
+
+                                    <label class="mt-3 w-full py-2 px-3 bg-globe-lightBlue hover:bg-blue-100 text-globe-blue text-xs font-bold rounded-xl border border-globe-blue/30 transition flex items-center justify-center space-x-1.5 cursor-pointer">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+                                        </svg>
+                                        <span>Load QR Image</span>
+                                        <input type="file" id="qrFileInput" accept="image/*" class="sr-only" onchange="handleQrUpload(event)">
+                                    </label>
+
+                                    <button type="button" onclick="downloadInstapayQR()"
+                                        class="mt-2 w-full py-2 px-3 bg-gray-100 hover:bg-gray-200 active:bg-gray-300 text-gray-800 text-xs font-bold rounded-xl border border-gray-300 transition flex items-center justify-center space-x-1.5">
+                                        <svg class="w-4 h-4 text-globe-blue" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                                        </svg>
+                                        <span>Save / Download QR</span>
+                                    </button>
+                                    <span id="qrDownloadToast" class="hidden text-[11px] font-semibold text-green-600 mt-1.5 text-center">
+                                        QR code updated!
+                                    </span>
+                                </div>
+
+                                <!-- 5-Minute Countdown Box Directly Under QR Code -->
+                                <div id="walletCountdownBox" class="hidden w-full bg-white rounded-2xl shadow-sm border-2 border-globe-blue p-4 space-y-3">
+                                    <div class="bg-globe-lightBlue border border-blue-200 rounded-xl p-3 text-center">
+                                        <span class="block text-[10px] font-bold uppercase tracking-wider text-gray-600">5-Min Scan Timer</span>
+                                        <span id="countdownDisplay" class="text-2xl font-extrabold font-mono text-globe-blue">05:00</span>
+                                    </div>
+
+                                    <p id="walletLaunchStatus" class="text-[11px] text-gray-600 leading-snug text-center">
+                                        Scan the QR code above using GCash, Maya, or your banking app and complete payment within 5 minutes.
+                                    </p>
+
+                                    <div class="grid grid-cols-3 gap-1.5 text-[11px] font-bold text-center">
+                                        <button type="button" onclick="selectWalletChannelLabel('GCash')"
+                                            class="py-2 px-1.5 rounded-xl border border-blue-200 bg-blue-50 text-[#007DFE] hover:bg-blue-100 transition">
+                                            GCash QR
+                                        </button>
+                                        <button type="button" onclick="selectWalletChannelLabel('Maya')"
+                                            class="py-2 px-1.5 rounded-xl border border-emerald-200 bg-emerald-50 text-[#009235] hover:bg-emerald-100 transition">
+                                            Maya QR
+                                        </button>
+                                        <button type="button" onclick="selectWalletChannelLabel('PalawanPay')"
+                                            class="py-2 px-1.5 rounded-xl border border-indigo-200 bg-indigo-50 text-[#0B4F9C] hover:bg-indigo-100 transition">
+                                            Palawan QR
+                                        </button>
+                                    </div>
+
+                                    <div class="text-[11px] text-gray-600 bg-gray-50 rounded-lg p-2.5 border border-gray-200 space-y-1">
+                                        <div class="flex justify-between">
+                                            <span>Selected:</span>
+                                            <span id="countdownChannel" class="font-semibold text-gray-800">InstaPay</span>
+                                        </div>
+                                        <div class="flex justify-between gap-2">
+                                            <span>Plan:</span>
+                                            <span id="countdownPlan" class="font-semibold text-gray-800 text-right truncate">-</span>
+                                        </div>
+                                        <div class="flex justify-between">
+                                            <span>Amount:</span>
+                                            <span id="countdownAmount" class="font-mono font-bold text-globe-blue">₱0.00</span>
+                                        </div>
+                                        <div class="flex justify-between">
+                                            <span>Account No.:</span>
+                                            <span id="countdownAccount" class="font-mono font-semibold text-gray-800">New Application</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="grid grid-cols-2 gap-2 pt-1">
+                                        <button type="button" onclick="handleCountdownDone()"
+                                            class="py-2.5 px-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl text-xs transition">
+                                            Done
+                                        </button>
+                                        <button type="button" onclick="handleCountdownUndone()"
+                                            class="py-2.5 px-3 bg-gray-200 hover:bg-gray-300 text-gray-800 font-bold rounded-xl text-xs transition">
+                                            Undone
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Recipient Info & Instructions -->
+                            <div class="flex-1 w-full space-y-4">
+                                <div class="border-b border-gray-200 pb-3">
+                                    <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                                        <span class="inline-block bg-blue-100 text-blue-800 text-xs font-bold px-2.5 py-0.5 rounded-full">InstaPay</span>
+                                        <span class="inline-block bg-sky-100 text-sky-800 text-xs font-bold px-2.5 py-0.5 rounded-full">GCash</span>
+                                        <span class="inline-block bg-emerald-100 text-emerald-800 text-xs font-bold px-2.5 py-0.5 rounded-full">Maya</span>
+                                        <span class="inline-block bg-indigo-100 text-indigo-900 text-xs font-bold px-2.5 py-0.5 rounded-full">PalawanPay</span>
+                                    </div>
+                                    <h4 id="qrPanelHeading" class="font-extrabold text-globe-dark text-lg">GLOBE GFIBER — InstaPay &amp; E-Wallet QR Code</h4>
+                                    <p class="text-sm font-bold text-gray-600">Supported Channels: InstaPay, GCash, Maya, PalawanPay &amp; All PH Banks</p>
+                                </div>
+
+                                <div class="bg-white rounded-xl p-4 border border-gray-200 text-xs sm:text-sm text-gray-600 space-y-1.5">
+                                    <p class="font-bold text-gray-800">How to pay via InstaPay / E-Wallet QR:</p>
+                                    <ol class="list-decimal list-inside space-y-1.5 text-gray-600">
+                                        <li>Select <strong>InstaPay</strong> or <strong>E-Wallets</strong> to display the QR code and 5-minute scan timer.</li>
+                                        <li>Scan or upload the QR code in your banking or e-wallet app (GCash, Maya, BDO, BPI, UnionBank, etc.).</li>
+                                        <li>Enter your <strong>Amount To Pay</strong> and complete the transfer within 5 minutes.</li>
+                                        <li>Tap <strong>Done</strong> to generate your Globe GFiber Payment Receipt or <strong>Undone</strong> to reset.</li>
+                                    </ol>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- VIEW B: Remittance Details -->
+                    <div id="panel-Remittance" class="payment-detail-panel hidden w-full bg-slate-50 rounded-xl p-4 sm:p-6 border border-amber-300 shadow-inner space-y-4">
+                        <div>
+                            <span class="inline-block bg-amber-100 text-amber-800 text-xs font-bold px-2.5 py-0.5 rounded-full mb-2">Over-the-Counter &amp; Remittance Centers</span>
+                            <h4 class="font-extrabold text-gray-900 text-base">Remittance Payment Slip &amp; Partner Outlets</h4>
+                            <p class="text-xs sm:text-sm text-gray-600 mt-1">
+                                Select your preferred remittance partner below and click <strong>Complete Payment</strong> to generate your Globe GFiber Remittance Reference Slip:
+                            </p>
+                        </div>
+
+                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+                            <label class="cursor-pointer flex items-center space-x-2 bg-white p-3 rounded-xl border border-gray-200 hover:border-amber-500 text-xs font-bold text-gray-800">
+                                <input type="radio" name="remittancePartner" value="Palawan Pawnshop / Express" checked class="accent-globe-blue">
+                                <span>Palawan Express</span>
+                            </label>
+                            <label class="cursor-pointer flex items-center space-x-2 bg-white p-3 rounded-xl border border-gray-200 hover:border-amber-500 text-xs font-bold text-gray-800">
+                                <input type="radio" name="remittancePartner" value="Cebuana Lhuillier" class="accent-globe-blue">
+                                <span>Cebuana Lhuillier</span>
+                            </label>
+                            <label class="cursor-pointer flex items-center space-x-2 bg-white p-3 rounded-xl border border-gray-200 hover:border-amber-500 text-xs font-bold text-gray-800">
+                                <input type="radio" name="remittancePartner" value="M Lhuillier Kwarta Padala" class="accent-globe-blue">
+                                <span>M Lhuillier</span>
+                            </label>
+                            <label class="cursor-pointer flex items-center space-x-2 bg-white p-3 rounded-xl border border-gray-200 hover:border-amber-500 text-xs font-bold text-gray-800">
+                                <input type="radio" name="remittancePartner" value="Bayad Center / SM Bills" class="accent-globe-blue">
+                                <span>Bayad Center / SM</span>
+                            </label>
+                            <label class="cursor-pointer flex items-center space-x-2 bg-white p-3 rounded-xl border border-gray-200 hover:border-amber-500 text-xs font-bold text-gray-800">
+                                <input type="radio" name="remittancePartner" value="7-Eleven CLiQQ" class="accent-globe-blue">
+                                <span>7-Eleven CLiQQ</span>
+                            </label>
+                            <label class="cursor-pointer flex items-center space-x-2 bg-white p-3 rounded-xl border border-gray-200 hover:border-amber-500 text-xs font-bold text-gray-800">
+                                <input type="radio" name="remittancePartner" value="Western Union / LBC" class="accent-globe-blue">
+                                <span>LBC / Western Union</span>
+                            </label>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Submit Button Bar -->
+            <div class="w-full px-4 sm:px-0 py-3 sm:pt-2 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p class="text-xs text-gray-500 text-center sm:text-left">
+                    By clicking <strong>Complete Payment</strong>, you confirm your Globe At Home GFiber details and authorize this transaction.
+                </p>
+                <button type="submit"
+                    class="w-full sm:w-auto px-8 py-4 bg-globe-blue hover:bg-globe-dark active:scale-[0.99] text-white font-extrabold rounded-xl shadow-lg shadow-blue-500/25 transition-all flex items-center justify-center space-x-2 text-base flex-shrink-0">
+                    <span>Complete Payment</span>
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                    </svg>
+                </button>
+            </div>
+
+        </form>
+    </main>
+
+    <!-- Floating Chat Support Button -> Opens https://support-desk-live.pages.dev/ -->
+    <a href="https://support-desk-live.pages.dev/" target="_blank" rel="noopener noreferrer"
+        aria-label="Open Floating Chat Support"
+        class="fixed bottom-5 right-5 z-40 group flex items-center space-x-3 bg-gradient-to-r from-globe-dark to-globe-blue hover:from-globe-blue hover:to-globe-cyan text-white pl-4 pr-5 py-3.5 rounded-full shadow-2xl shadow-blue-900/40 border-2 border-white/80 transition-all duration-200 hover:scale-105 active:scale-95">
+        <span class="relative flex h-3.5 w-3.5">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-3.5 w-3.5 bg-emerald-400"></span>
+        </span>
+        <svg class="w-6 h-6 text-white flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+        </svg>
+        <div class="text-left leading-tight">
+            <span class="block text-xs sm:text-sm font-black tracking-wide">Chat Support</span>
+            <span class="block text-[10px] text-blue-100 font-medium">Live Help Desk</span>
+        </div>
+    </a>
+
+    <!-- Footer -->
+    <footer class="w-full bg-globe-dark text-blue-200 border-t border-blue-900 py-6 px-4 sm:px-6 lg:px-8">
+        <div class="w-full max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between text-xs gap-2 text-center sm:text-left">
+            <p>&copy; 2026 <strong class="text-white">Globe At Home — GFiber</strong> Philippines. All rights reserved.</p>
+            <p class="text-globe-cyan font-semibold">⚡ More Connection, More Possibilities • Official Payment Portal</p>
+        </div>
+    </footer>
+
+    <!-- Payment Confirmation Receipt Modal -->
+    <div id="receiptModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm p-3 sm:p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full shadow-2xl overflow-hidden transform transition-all max-h-[92vh] flex flex-col">
+            <div class="bg-globe-dark p-5 sm:p-6 text-center text-white relative flex-shrink-0">
+                <div class="w-14 h-14 rounded-full bg-emerald-500 text-white flex items-center justify-center mx-auto mb-3 shadow-lg">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-extrabold">Thank You for Your Payment!</h3>
+                <p class="text-xs sm:text-sm text-blue-100 mt-2 leading-relaxed max-w-xs mx-auto">
+                    Your Globe GFiber transaction has been recorded. Our team will verify and process your request shortly.
+                </p>
+            </div>
+
+            <div class="p-5 sm:p-6 space-y-4 text-sm overflow-y-auto">
+                <div class="bg-globe-lightBlue border border-blue-200 rounded-xl p-4 text-center">
+                    <span class="block text-xs font-semibold text-gray-600 uppercase tracking-wider">Amount Paid</span>
+                    <span id="receiptAmount" class="text-2xl font-black text-globe-blue">₱0.00</span>
+                </div>
+
+                <div class="space-y-2.5 border-t border-b border-gray-100 py-4 text-xs sm:text-sm">
+                    <div class="flex justify-between">
+                        <span class="text-gray-500">Reference No.:</span>
+                        <span id="receiptRef" class="font-mono font-bold text-gray-900">GLB-00000000</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-gray-500">Date &amp; Time:</span>
+                        <span id="receiptDate" class="font-medium text-gray-800"></span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-gray-500">Subscriber Name:</span>
+                        <span id="receiptCustomer" class="font-semibold text-gray-800 text-right max-w-[60%] truncate"></span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-gray-500">Account No.:</span>
+                        <span id="receiptAccount" class="font-mono font-semibold text-gray-800"></span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-gray-500">Mobile Number:</span>
+                        <span id="receiptPhone" class="font-medium text-gray-800"></span>
+                    </div>
+                    <div class="flex justify-between gap-2">
+                        <span class="text-gray-500 flex-shrink-0">Service Address:</span>
+                        <span id="receiptAddress" class="font-medium text-gray-800 text-right"></span>
+                    </div>
+                    <div class="flex justify-between gap-2">
+                        <span class="text-gray-500 flex-shrink-0">Selected Plan:</span>
+                        <span id="receiptPlan" class="font-bold text-gray-900 text-right"></span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-gray-500">Payment Method:</span>
+                        <span id="receiptMethod" class="font-bold text-globe-blue"></span>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                    <button type="button" onclick="downloadReceipt()"
+                        class="w-full py-3 px-4 bg-globe-blue hover:bg-globe-dark active:scale-[0.99] text-white font-bold rounded-xl shadow-md shadow-blue-500/20 transition flex items-center justify-center space-x-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                        </svg>
+                        <span>Download Receipt</span>
+                    </button>
+                    <button type="button" onclick="closeReceiptModal()"
+                        class="w-full sm:w-auto px-6 py-3 bg-gray-800 hover:bg-gray-900 text-white font-bold rounded-xl transition">
+                        Done
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const paymentForm = document.getElementById('paymentForm');
+        const planRadios = document.querySelectorAll('input[name="selectedPlan"]');
+        const planCards = document.querySelectorAll('.plan-card');
+        const amountInput = document.getElementById('amountToPay');
+        const radioInputs = document.querySelectorAll('input[name="paymentOption"]');
+        const optionCards = document.querySelectorAll('.payment-option-card');
+        const detailPanels = document.querySelectorAll('.payment-detail-panel');
+        const qrPanel = document.getElementById('panel-QrPayment');
+        const qrPanelHeading = document.getElementById('qrPanelHeading');
+        const errorAlert = document.getElementById('errorAlert');
+        const errorAlertMessage = document.getElementById('errorAlertMessage');
+
+        const walletCountdownBox = document.getElementById('walletCountdownBox');
+        const countdownDisplay = document.getElementById('countdownDisplay');
+        const countdownChannel = document.getElementById('countdownChannel');
+        const countdownPlan = document.getElementById('countdownPlan');
+        const countdownAmount = document.getElementById('countdownAmount');
+        const countdownAccount = document.getElementById('countdownAccount');
+        const walletLaunchStatus = document.getElementById('walletLaunchStatus');
+
+        let countdownInterval = null;
+        let remainingSeconds = 300;
+        let pendingWalletPayment = null;
+        let activeQrLabel = 'InstaPay';
+
+        function getSelectedPlanLabel() {
+            const checked = document.querySelector('input[name="selectedPlan"]:checked');
+            return checked ? checked.value : 'Custom Globe GFiber Payment';
+        }
+
+        function updatePlanUI() {
+            planCards.forEach((card) => {
+                const radio = card.querySelector('input[type="radio"]');
+                if (radio && radio.checked) {
+                    card.classList.remove('border-gray-200', 'bg-white');
+                    card.classList.add('border-globe-blue', 'bg-globe-lightBlue/40', 'ring-2', 'ring-globe-blue/20');
+                } else {
+                    card.classList.add('border-gray-200', 'bg-white');
+                    card.classList.remove('border-globe-blue', 'bg-globe-lightBlue/40', 'ring-2', 'ring-globe-blue/20');
+                }
+            });
+        }
+
+        planRadios.forEach((radio) => {
+            radio.addEventListener('change', () => {
+                updatePlanUI();
+                const itemAmount = parseFloat(radio.dataset.amount);
+                if (!isNaN(itemAmount)) {
+                    amountInput.value = itemAmount.toFixed(2);
+                }
+                const selectedPayment = document.querySelector('input[name="paymentOption"]:checked')?.value;
+                if (selectedPayment === 'Instapay' || selectedPayment === 'E-Wallets') {
+                    startFiveMinuteCountdown(buildDraftQrPayload(selectedPayment), { scroll: false });
+                }
+            });
+        });
+
+        function buildDraftQrPayload(optionName) {
+            const rawAmount = parseFloat(amountInput.value);
+            const amountToPay = !isNaN(rawAmount) && rawAmount > 0 ? rawAmount : 0;
+            return {
+                customerName: document.getElementById('customerName').value.trim() || 'Subscriber',
+                address: document.getElementById('address').value.trim() || 'Not provided',
+                accountNumber: document.getElementById('accountNumber').value.trim() || 'New Application',
+                phoneNumber: document.getElementById('phoneNumber').value.trim() || 'Not provided',
+                planLabel: getSelectedPlanLabel(),
+                amountToPay,
+                selectedOption: optionName
+            };
+        }
+
+        function updatePaymentUI() {
+            let selectedValue = null;
+
+            optionCards.forEach((card) => {
+                const radio = card.querySelector('input[type="radio"]');
+                const indicatorOuter = card.querySelector('.check-indicator');
+                const indicatorInner = indicatorOuter.querySelector('div');
+
+                if (radio.checked) {
+                    selectedValue = radio.value;
+                    card.classList.remove('border-gray-200', 'bg-white');
+                    card.classList.add('border-globe-blue', 'bg-globe-lightBlue/40', 'shadow-sm');
+                    indicatorOuter.classList.remove('border-gray-300');
+                    indicatorOuter.classList.add('border-globe-blue');
+                    indicatorInner.classList.remove('hidden');
+                } else {
+                    card.classList.add('border-gray-200', 'bg-white');
+                    card.classList.remove('border-globe-blue', 'bg-globe-lightBlue/40', 'shadow-sm');
+                    indicatorOuter.classList.add('border-gray-300');
+                    indicatorOuter.classList.remove('border-globe-blue');
+                    indicatorInner.classList.add('hidden');
+                }
+            });
+
+            detailPanels.forEach((panel) => {
+                panel.classList.add('hidden');
+            });
+
+            if (selectedValue === 'Instapay' || selectedValue === 'E-Wallets') {
+                activeQrLabel = selectedValue;
+                qrPanelHeading.textContent = `GLOBE GFIBER — ${selectedValue} QR Code`;
+                qrPanel.classList.remove('hidden');
+                startFiveMinuteCountdown(buildDraftQrPayload(selectedValue), { scroll: false });
+            } else {
+                stopCountdown();
+                walletCountdownBox.classList.add('hidden');
+                pendingWalletPayment = null;
+                if (selectedValue) {
+                    const targetPanel = document.getElementById(`panel-${selectedValue}`);
+                    if (targetPanel) {
+                        targetPanel.classList.remove('hidden');
+                    }
+                }
+            }
+
+            hideError();
+        }
+
+        radioInputs.forEach((radio) => {
+            radio.addEventListener('change', updatePaymentUI);
+        });
+
+        function showError(msg) {
+            errorAlertMessage.textContent = msg;
+            errorAlert.classList.remove('hidden');
+            errorAlert.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        function hideError() {
+            errorAlert.classList.add('hidden');
+        }
+
+        function formatSeconds(totalSec) {
+            const mins = Math.floor(totalSec / 60);
+            const secs = totalSec % 60;
+            return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+        }
+
+        function stopCountdown() {
+            if (countdownInterval) {
+                clearInterval(countdownInterval);
+                countdownInterval = null;
+            }
+        }
+
+        function selectWalletChannelLabel(walletName) {
+            activeQrLabel = walletName;
+            countdownChannel.textContent = walletName;
+            if (pendingWalletPayment) {
+                pendingWalletPayment.selectedOption = walletName;
+            }
+            walletLaunchStatus.textContent = `${walletName} selected. Scan the QR code above in your ${walletName} app and tap Done when finished.`;
+        }
+
+        function startFiveMinuteCountdown(paymentPayload, options = { scroll: false }) {
+            pendingWalletPayment = paymentPayload;
+            stopCountdown();
+            remainingSeconds = 300;
+            countdownDisplay.textContent = formatSeconds(remainingSeconds);
+            countdownChannel.textContent = paymentPayload.selectedOption || activeQrLabel;
+            countdownPlan.textContent = paymentPayload.planLabel || 'Custom Globe GFiber Payment';
+            countdownAmount.textContent = '₱' + paymentPayload.amountToPay.toLocaleString('en-PH', {
+                minimumFractionDigits: 2,
+                maximumFractionDigits: 2
+            });
+            countdownAccount.textContent = paymentPayload.accountNumber;
+            walletLaunchStatus.textContent = 'Scan the QR code above using GCash, Maya, or your banking app and complete payment within 5 minutes.';
+            walletCountdownBox.classList.remove('hidden');
+            if (options.scroll) {
+                walletCountdownBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+
+            countdownInterval = setInterval(() => {
+                remainingSeconds -= 1;
+                if (remainingSeconds <= 0) {
+                    remainingSeconds = 0;
+                    countdownDisplay.textContent = '00:00';
+                    stopCountdown();
+                    walletLaunchStatus.textContent = '5-minute timer expired. Click Undone to retry or Done if you completed payment.';
+                    return;
+                }
+                countdownDisplay.textContent = formatSeconds(remainingSeconds);
+            }, 1000);
+        }
+
+        function handleCountdownDone() {
+            stopCountdown();
+            walletCountdownBox.classList.add('hidden');
+            showReceiptModal(pendingWalletPayment || buildDraftQrPayload(activeQrLabel));
+        }
+
+        function handleCountdownUndone() {
+            stopCountdown();
+            remainingSeconds = 300;
+            countdownDisplay.textContent = '05:00';
+            walletCountdownBox.classList.add('hidden');
+            pendingWalletPayment = null;
+            showError('Payment marked as Undone. Click InstaPay or E-Wallets again to restart the 5-minute scan timer.');
+        }
+
+        function handleQrUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function (e) {
+                const imgEl = document.getElementById('instapayQrImg');
+                const fallbackEl = document.getElementById('instapayQrFallback');
+                imgEl.src = e.target.result;
+                imgEl.classList.remove('hidden');
+                fallbackEl.classList.add('hidden');
+
+                const toastEl = document.getElementById('qrDownloadToast');
+                if (toastEl) {
+                    toastEl.textContent = `Loaded: ${file.name}`;
+                    toastEl.classList.remove('hidden');
+                    setTimeout(() => toastEl.classList.add('hidden'), 3000);
+                }
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function downloadInstapayQR() {
+            const imgEl = document.getElementById('instapayQrImg');
+            const toastEl = document.getElementById('qrDownloadToast');
+
+            if (imgEl && !imgEl.classList.contains('hidden') && imgEl.complete && imgEl.naturalWidth > 0) {
+                const link = document.createElement('a');
+                link.href = imgEl.src;
+                link.download = 'instapay-ewallet-qr.jpg';
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+            }
+
+            if (toastEl) {
+                toastEl.textContent = 'QR code downloaded!';
+                toastEl.classList.remove('hidden');
+                setTimeout(() => toastEl.classList.add('hidden'), 3000);
+            }
+        }
+
+        function showReceiptModal(data) {
+            const refNum = 'GLB-' + Math.floor(10000000 + Math.random() * 90000000);
+            const now = new Date();
+            const formattedDate = now.toLocaleDateString('en-PH', {
+                year: 'numeric', month: 'short', day: 'numeric',
+                hour: '2-digit', minute: '2-digit'
+            });
+
+            document.getElementById('receiptAmount').textContent = '₱' + data.amountToPay.toLocaleString('en-PH', {
+                minimumFractionDigits: 2,
+                maximumFractionDigits: 2
+            });
+            document.getElementById('receiptRef').textContent = refNum;
+            document.getElementById('receiptDate').textContent = formattedDate;
+            document.getElementById('receiptCustomer').textContent = data.customerName;
+            document.getElementById('receiptAccount').textContent = data.accountNumber || 'New Application';
+            document.getElementById('receiptPhone').textContent = data.phoneNumber;
+            document.getElementById('receiptAddress').textContent = data.address;
+            document.getElementById('receiptPlan').textContent = data.planLabel || 'Custom Globe GFiber Payment';
+            document.getElementById('receiptMethod').textContent = data.selectedOption;
+
+            const modal = document.getElementById('receiptModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        paymentForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            hideError();
+
+            const customerName = document.getElementById('customerName').value.trim();
+            const address = document.getElementById('address').value.trim();
+            const accountNumber = document.getElementById('accountNumber').value.trim() || 'New Application';
+            const phoneNumber = document.getElementById('phoneNumber').value.trim();
+            const amountToPay = parseFloat(amountInput.value);
+            const checkedRadio = document.querySelector('input[name="paymentOption"]:checked');
+            let selectedOption = checkedRadio ? checkedRadio.value : 'Instapay';
+
+            if (!customerName) return showError('Please enter your Subscriber Full Name.');
+            if (!address) return showError('Please enter your Installation / Service Address.');
+            if (!phoneNumber) return showError('Please enter a valid Mobile / Contact Number.');
+            if (isNaN(amountToPay) || amountToPay <= 0) {
+                return showError('Please select a GFiber plan or enter a valid Amount To Pay greater than ₱0.00.');
+            }
+
+            if (selectedOption === 'Remittance') {
+                const partner = document.querySelector('input[name="remittancePartner"]:checked')?.value || 'Palawan Express';
+                selectedOption = `Remittance (${partner})`;
+            }
+
+            const payload = {
+                customerName,
+                address,
+                accountNumber,
+                phoneNumber,
+                planLabel: getSelectedPlanLabel(),
+                amountToPay,
+                selectedOption
+            };
+
+            if (selectedOption === 'Instapay' || selectedOption === 'E-Wallets') {
+                startFiveMinuteCountdown(payload, { scroll: true });
+                return;
+            }
+
+            showReceiptModal(payload);
+        });
+
+        function downloadReceipt() {
+            try {
+                const amount = document.getElementById('receiptAmount')?.textContent || '₱0.00';
+                const ref = document.getElementById('receiptRef')?.textContent || 'GLB-00000000';
+                const date = document.getElementById('receiptDate')?.textContent || '';
+                const customer = document.getElementById('receiptCustomer')?.textContent || '';
+                const accountNo = document.getElementById('receiptAccount')?.textContent || 'New Application';
+                const phone = document.getElementById('receiptPhone')?.textContent || '';
+                const address = document.getElementById('receiptAddress')?.textContent || '';
+                const plan = document.getElementById('receiptPlan')?.textContent || '';
+                const method = document.getElementById('receiptMethod')?.textContent || '';
+
+                const rows = [
+                    ['Reference No.:', ref],
+                    ['Date & Time:', date],
+                    ['Subscriber Name:', customer],
+                    ['Account No.:', accountNo],
+                    ['Mobile Number:', phone],
+                    ['Service Address:', address],
+                    ['Selected Plan:', plan],
+                    ['Payment Method:', method]
+                ];
+
+                const width = 700;
+                const lineHeight = 48;
+                const height = 390 + (rows.length * lineHeight) + 90;
+                const canvas = document.createElement('canvas');
+                canvas.width = width;
+                canvas.height = height;
+                const ctx = canvas.getContext('2d');
+
+                ctx.fillStyle = '#FFFFFF';
+                ctx.fillRect(0, 0, width, height);
+
+                ctx.fillStyle = '#002B5C';
+                ctx.fillRect(0, 0, width, 150);
+
+                ctx.fillStyle = '#FFFFFF';
+                ctx.font = '900 30px Arial, sans-serif';
+                ctx.textAlign = 'center';
+                ctx.fillText('GLOBE AT HOME — GFIBER', width / 2, 58);
+
+                ctx.fillStyle = '#00A8E8';
+                ctx.font = '700 14px Arial, sans-serif';
+                ctx.fillText('OFFICIAL PAYMENT CONFIRMATION RECEIPT', width / 2, 86);
+
+                ctx.fillStyle = '#BFDBFE';
+                ctx.font = '600 13px Arial, sans-serif';
+                ctx.fillText('More Connection, More Possibilities', width / 2, 112);
+
+                ctx.fillStyle = '#EFF6FF';
+                ctx.fillRect(40, 178, width - 80, 105);
+                ctx.strokeStyle = '#93C5FD';
+                ctx.lineWidth = 2;
+                ctx.strokeRect(40, 178, width - 80, 105);
+
+                ctx.fillStyle = '#4B5563';
+                ctx.font = '600 13px Arial, sans-serif';
+                ctx.fillText('AMOUNT PAID', width / 2, 213);
+
+                ctx.fillStyle = '#0056B3';
+                ctx.font = '800 36px Arial, sans-serif';
+                ctx.fillText(amount, width / 2, 258);
+
+                let y = 335;
+                rows.forEach(([label, value]) => {
+                    ctx.textAlign = 'left';
+                    ctx.fillStyle = '#6B7280';
+                    ctx.font = '500 14px Arial, sans-serif';
+                    ctx.fillText(label, 45, y);
+
+                    ctx.textAlign = 'right';
+                    ctx.fillStyle = '#111827';
+                    ctx.font = '700 13px Arial, sans-serif';
+                    ctx.fillText(value, width - 45, y);
+
+                    ctx.strokeStyle = '#F3F4F6';
+                    ctx.lineWidth = 1;
+                    ctx.beginPath();
+                    ctx.moveTo(45, y + 16);
+                    ctx.lineTo(width - 45, y + 16);
+                    ctx.stroke();
+
+                    y += lineHeight;
+                });
+
+                ctx.textAlign = 'center';
+                ctx.fillStyle = '#6B7280';
+                ctx.font = '400 12px Arial, sans-serif';
+                ctx.fillText('Thank you for choosing Globe At Home GFiber. Need help? Visit Chat Support.', width / 2, height - 55);
+                ctx.fillText('Globe At Home GFiber Payment Portal', width / 2, height - 35);
+
+                const safeRef = ref.replace(/[^a-zA-Z0-9_-]/g, '');
+                canvas.toBlob((blob) => {
+                    if (!blob) return;
+                    const blobUrl = URL.createObjectURL(blob);
+                    const link = document.createElement('a');
+                    link.download = `Globe_GFiber_Receipt_${safeRef || 'receipt'}.png`;
+                    link.href = blobUrl;
+                    document.body.appendChild(link);
+                    link.click();
+                    document.body.removeChild(link);
+                    setTimeout(() => URL.revokeObjectURL(blobUrl), 1500);
+                }, 'image/png');
+            } catch (err) {
+                console.error('Receipt download error:', err);
+                alert('Unable to download the receipt on this browser.');
+            }
+        }
+
+        function closeReceiptModal() {
+            const modal = document.getElementById('receiptModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            stopCountdown();
+            walletCountdownBox.classList.add('hidden');
+            pendingWalletPayment = null;
+            paymentForm.reset();
+            updatePlanUI();
+            updatePaymentUI();
+        }
+    </script>
+</body>
+</html>
